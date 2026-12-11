@@ -1,2 +1,2 @@
 
-it is read.meg
+it is readme
